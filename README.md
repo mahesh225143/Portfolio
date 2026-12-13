@@ -1,16 +1,21 @@
-# React + Vite
+# Mahesh Kumar Pallagani: portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React and three.js (react-three-fiber), built with Vite.
 
-Currently, two official plugins are available:
+- `npm install`, then `npm run dev`: open the site at http://localhost:5180
+- `npm run build`: make the finished site in `dist`
+- To publish, upload the `dist` folder to Netlify
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Where to change things:
 
-## React Compiler
+- **Words, projects, jobs, numbers and links:** `src/content.js`
+- **Colours, fonts and sizes:** `src/styles.css`
+- **The first long scene (doorway, blue page, arch, About me):** `src/Intro.jsx`
+- **Projects:** `src/Work.jsx`. The pictures on the screens are drawn in `src/scene/cards.js`.
+- **The tool balls:** `src/Tools.jsx` and `src/balls.js`
+- **Experience, certifications, contact:** `src/Journey.jsx`
+- **3D:** `src/scene/World.jsx` (camera and timing), `door.js` (glass doorway and sky), `liquid.js` (metal drops), `post.js` (glow and film finish)
+- **Pictures shown where 3D cannot run:** `public/still`
+- **CV:** replace the file in Google Drive and keep the same link
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The design before this one is kept in `design-options/dark-glass`.
